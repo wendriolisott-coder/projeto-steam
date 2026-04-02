@@ -1,0 +1,38 @@
+----adicionar/remover favorito----
+{
+  "titulo": ""
+}
+
+----cadastrar jogo----
+{
+  "titulo": "",
+  "descricao": "",
+  "preco": 0,
+  "genero": "",
+  "dataLancamento": "",
+  "tamanho:" 0,
+  "capa:" "",
+  "idadeMinima:" 
+}
+
+model Jogos {
+  id                Int      @id @default(autoincrement())
+  titulo            String   @unique
+  descricao         String
+  preco             Float
+  genero            String
+  dataLancamento    DateTime
+  tamanho           Float
+  capa              String
+  idadeMinima       Int
+}
+
+----remover jogo----
+{
+  "titulo": ""
+}
+
+----filtrar jogo por genero----
+{
+  "genero": ""
+}
