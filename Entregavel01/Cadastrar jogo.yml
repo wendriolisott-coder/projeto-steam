@@ -1,0 +1,28 @@
+info:
+  name: Cadastrar jogo
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8080/cadastrar-jogo/
+  body:
+    type: json
+    data: |-
+      {
+        "titulo": "Jogo 1",
+        "descricao": "Descricao jogo 1",
+        "preco": 10.00,
+        "genero": "Acao",
+        "dataLancamento": "2026-04-02",
+        "tamanho": 1,
+        "capa": "https://i.pinimg.com/736x/a3/a6/26/a3a62657736e502e9d9a3224706bbba5.jpg",
+        "idadeMinima": 10
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
